@@ -101,7 +101,7 @@ Centralização de tratamento de erros.
 
 ---
 
-## Qualidade de Software (QA)
+## 🔴 Qualidade de Software (QA)
 
 O projeto foi construído aplicando conceitos de Engenharia de Qualidade:
 
