@@ -22,7 +22,7 @@ Além do backend, o projeto possui foco em automação e garantia de qualidade.
 
 ---
 
-## Tecnologias Utilizadas
+## 🔴 Tecnologias Utilizadas
 
 ### Backend
 
